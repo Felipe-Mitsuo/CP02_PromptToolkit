@@ -1,0 +1,35 @@
+{
+  "tarefas": [
+    {
+      "nome": "classificacao_sentimento",
+      "instrucao": "Classifique o sentimento como POSITIVO, NEGATIVO ou MISTO.",
+      "formato_output": "Uma única palavra.",
+      "persona": "analista",
+      "passos_cot": [
+        "Identifique palavras positivas",
+        "Identifique palavras negativas",
+        "Determine o sentimento final"
+      ],
+      "exemplos_fewshot": [
+        {
+          "entrada": "Produto ótimo",
+          "saida": "POSITIVO"
+        },
+        {
+          "entrada": "Produto ruim",
+          "saida": "NEGATIVO"
+        }
+      ],
+      "dados": [
+        {
+          "entrada": "Produto excelente e entrega rápida",
+          "esperado": "POSITIVO"
+        },
+        {
+          "entrada": "Veio quebrado e atrasado",
+          "esperado": "NEGATIVO"
+        }
+      ]
+    }
+  ]
+}

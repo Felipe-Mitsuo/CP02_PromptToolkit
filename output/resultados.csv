@@ -1,0 +1,9 @@
+tarefa,tecnica,entrada,resposta,esperado,acuracia,tempo_ms,tokens
+classificacao_sentimento,zero_shot,Produto excelente e entrega rápida,POSITIVO,POSITIVO,True,1373.26,22
+classificacao_sentimento,few_shot,Produto excelente e entrega rápida,POSITIVO,POSITIVO,True,2072.55,33
+classificacao_sentimento,cot,Produto excelente e entrega rápida,POSITIVO,POSITIVO,True,1957.88,39
+classificacao_sentimento,role_prompting,Produto excelente e entrega rápida,POSITIVO,POSITIVO,True,1152.35,22
+classificacao_sentimento,zero_shot,Veio quebrado e atrasado,NEGATIVO,NEGATIVO,True,3278.84,21
+classificacao_sentimento,few_shot,Veio quebrado e atrasado,NEGATIVO,NEGATIVO,True,1702.34,32
+classificacao_sentimento,cot,Veio quebrado e atrasado,NEGATIVO,NEGATIVO,True,2216.0,38
+classificacao_sentimento,role_prompting,Veio quebrado e atrasado,NEGATIVO,NEGATIVO,True,1325.1,21
